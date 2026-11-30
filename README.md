@@ -1,19 +1,18 @@
-# Chat Lock
 ChatLock
 
 ApexSlay Minecraft Plugins
 
-ChatLock is a Minecraft plugin designed to manage and control player chat interactions.
+ChatLock is a staff chat control plugin for Minecraft servers. It allows authorized staff members to lock the public chat, preventing regular players from sending messages while allowing staff members to continue communicating.
 
 Features
 
-Chat management
+Staff-Only Chat: Restricts public chat to authorized staff members.
 
-Lightweight and optimized
+Chat Lock: Allows staff to enable or disable public chat.
 
-Easy configuration
+Staff Communication: Authorized staff members can continue talking while chat is locked.
 
-Paper compatibility
+Simple Management: Easy chat control for server moderation.
 
 Requirements
 
@@ -25,18 +24,14 @@ Java 21
 
 Installation
 
-Download the latest .jar file from Releases.
+Download ChatLock from Releases.
 
 Place the JAR file into your server's plugins folder.
 
 Restart your server.
 
-Building
-
-mvn clean package
-
 Developer
 
-ApexSlay / Rexauh
+ApexSlay | Rexauh
 
 GitHub: https://github.com/hasrexauh
