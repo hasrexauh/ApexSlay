@@ -1,0 +1,19 @@
+name: ChatLock
+version: 1.0.0
+main: tr.chatlock.ChatLock
+api-version: "1.21"
+description: Sohbeti sadece yetkililere acar/kapatir.
+
+commands:
+  chatlock:
+    description: Sohbet kilidini acar veya kapatir.
+    usage: /<command>
+    aliases: [sohbetkilit, chatkapat, sohbet]
+
+permissions:
+  chatlock.toggle:
+    description: Sohbet kilidini acip kapatabilir.
+    default: op
+  chatlock.bypass:
+    description: Sohbet kilitliyken de yazabilir.
+    default: op

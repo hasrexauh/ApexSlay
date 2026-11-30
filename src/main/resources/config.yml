@@ -1,0 +1,5 @@
+messages:
+  locked-broadcast: "&c&lSohbet &7%player% &ctarafindan kapatildi. Sadece yetkililer yazabilir."
+  unlocked-broadcast: "&a&lSohbet &7%player% &atarafindan acildi. Herkes yazabilir."
+  cannot-chat: "&cSohbet su an kapali, sadece yetkililer yazabilir."
+  no-permission: "&cBu komutu kullanma yetkin yok."
